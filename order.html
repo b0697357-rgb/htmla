@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>線上訂購 ｜ 中秋好禮</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    body{font-family:'Noto Sans TC',sans-serif;margin:0;color:#222}
+    .container{max-width:980px;margin:0 auto;padding:24px}
+    header{padding:18px 0;border-bottom:1px solid #f0e6df}
+    a.back{display:inline-block;margin-bottom:12px;text-decoration:none;color:#555}
+    .form-wrap{min-height:80vh;padding:12px;border-radius:12px;border:1px solid #f0e6df;background:#fff}
+    iframe{width:100%;min-height:800px;border:0;border-radius:8px}
+    footer{padding:18px 0;color:#777;font-size:14px;border-top:1px solid #f0e6df;margin-top:28px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div style="font-weight:700;color:#C76D2E">中秋好禮市集</div>
+        <nav>
+          <a href="index.html">首頁</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <a class="back" href="index.html">← 回到首頁</a>
+
+      <h1>線上訂購表單</h1>
+      <p style="color:#666">請在表單中填寫您的訂購資訊與收件資料。提交後我們將以 email 聯繫您確認付款與出貨時間。</p>
+
+      <div class="form-wrap">
+        <!--
+          將下面 iframe 的 src 替換成你的 Google Form 的「嵌入」URL。
+          在 Google 表單中：按「送出」→ 選「<>」符號，複製該 iframe 的 src。
+        -->
+        <iframe src="REPLACE_WITH_YOUR_GOOGLE_FORM_EMBED_URL" title="訂購表單 (Google Form)"></iframe>
+      </div>
+
+    </main>
+
+    <footer>
+      © 中秋好禮市集 • 聯絡信箱: hello@example.com
+    </footer>
+  </div>
+</body>
+</html>
